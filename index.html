@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Campanas de Ónice</title>
+    <link href="estilo.css" rel="stylesheet" />
+</head>
+<body>
+    <header></header>
+    <main>
+
+        <!-- INTRODUCCIÓN -->
+        <section id="intro">
+            <h1 class="titulo-portada">Historia interactiva - Crea tu propio camino</h1>
+
+            <!-- Imagen pequeña + botón de play centrado -->
+            <div class="intro-imagen">
+                <img src="Intro.png" alt="Mar oscuro y daga de plata sobre el muelle">
+                <a href="#escena1" class="boton-play"></a>
+            </div>
+
+            <!-- Audio -->
+            <div class="audio">
+                <audio id="audio-fondo" controls loop>
+                    <source src="campanas.wav" type="audio/wav">
+                    Tu navegador no soporta audio.
+                </audio>
+                <span class="audio-hint">🔔 Activar Campanas del Abismo</span>
+            </div>
+        </section>
+
+        <!-- ESCENA 1 -->
+        <section id="escena1">
+            <h2>La costa inmóvil</h2>
+            <img src="Escena1.png" alt="Aldea costera con mar inmóvil y gente preocupada">
+            <p>
+                El mar se ha detenido. No hay olas, no hay espuma, solo una superficie quieta
+                que refleja el cielo como un espejo roto. Cada madrugada suena una campana bajo el agua
+                y tu aldea te mira como si fueras la última respuesta.
+            </p>
+            <p>
+                En tu mano, la plata pesa más de lo que debería. Alguien —o algo— ha dejado un mensaje
+                en el muelle: <strong>“La Campana Mayor llama a quien porta plata. Si no bajás a la Corte
+                Abisal de Ónice, la costa morirá.”</strong>
+            </p>
+            <p>
+                La aldea está al borde del colapso. La gente ya no duerme por el sonido de la campana.
+                La plata te enfría la piel, como si reconociera que vas a cruzar la línea que separa
+                tu mundo de la Corte Abisal de Ónice.
+            </p>
+
+            <div class="opciones">
+                <a class="opcion" href="#escena2">
+                    Opción 1 – Bajar esa misma noche, antes de que el mar mate todo.
+                </a>
+                <a class="opcion" href="#escena3">
+                    Opción 2 – Ir primero al límite del tratado: la roca vieja donde se juró la separación.
+                </a>
+            </div>
+        </section>
+
+        <!-- ESCENA 2 -->
+        <section id="escena2">
+            <h2>La puerta hundida</h2>
+            <img src="Escena2.png" alt="Puerta de coral oscuro con runas bajo el agua">
+            <p>
+                Descendés. Cuanto más bajás, menos “arriba” existe. La luz se quiebra en tiras verdes y
+                el frío ya no es solo temperatura, es peso. Frente a vos aparece una puerta de coral oscuro
+                cubierta de runas que se encienden cuando te acercás.
+            </p>
+            <p>
+                La magia Nyr te habla directo al pecho: <strong>“Decí tu nombre verdadero.”</strong>
+                Acá la palabra es contrato: decir la verdad te expone, mentir puede salvarte… o hundirte.
+            </p>
+
+            <div class="opciones">
+                <a class="opcion" href="#escena4">
+                    Opción 1 – Decir tu nombre real.
+                </a>
+                <a class="opcion" href="#escena5">
+                    Opción 2 – Mentir o dar un apodo.
+                </a>
+            </div>
+        </section>
+
+        <!-- ESCENA 3 -->
+        <section id="escena3">
+            <h2>El límite del tratado</h2>
+            <img src="Escena3.png" alt="Roca con runas y grieta de plata junto al mar">
+            <p>
+                La roca sellada con plata está resquebrajada. Durante años fue solo “la piedra del tratado”,
+                pero ahora ves la plata opaca y rota, como si algo la hubiera mordido desde adentro.
+            </p>
+            <p>
+                Ves restos de un juramento roto: no fue el mar el primero en traicionar. Tu aldea,
+                o tus ancestros, hicieron algo que no debían. Bajarás sabiendo que no bajás limpio/a.
+            </p>
+
+            <div class="opciones">
+                <a class="opcion" href="#escena2">
+                    Opción 1 – Aceptar esa verdad y bajar igual, cargando la culpa.
+                </a>
+                <a class="opcion" href="#escena5">
+                    Opción 2 – Bajar con rabia y desconfianza, decidido/a a no dejarte usar.
+                </a>
+            </div>
+        </section>
+
+        <!-- ESCENA 4 -->
+        <section id="escena4">
+            <h2>La Corte Abisal de Ónice</h2>
+            <img src="Escena4.png" alt="Sala bajo el agua con tres campanas y figura oscura al fondo">
+            <p>
+                Llegás a una sala enorme, como un palacio bajo el agua. Columnas vivas, luz fría,
+                sombras que se mueven como si respiraran. En el centro flotan tres campanas:
+            </p>
+            <ul>
+                <li><strong>Campana de Marea</strong> — devuelve el mar.</li>
+                <li><strong>Campana de Memoria</strong> — muestra la verdad completa del tratado.</li>
+                <li><strong>Campana de Ónice</strong> — concede dominio sobre la magia del abismo.</li>
+            </ul>
+            <p>
+                El Alto Nyr de Ónice aparece entre las sombras. No te ataca, no se inclina.
+                Te juzga con la calma de quien vio siglos:
+            </p>
+            <p class="dialogo">
+                “Solo podés tocar una. La plata en tu mano pagará el precio.”
+            </p>
+
+            <div class="opciones">
+                <a class="opcion" href="#final1">
+                    Opción 1 – Tocar la Campana de Marea.
+                </a>
+                <a class="opcion" href="#final2">
+                    Opción 2 – Tocar la Campana de Memoria.
+                </a>
+                <a class="opcion" href="#final3">
+                    Opción 3 – Tocar la Campana de Ónice.
+                </a>
+            </div>
+        </section>
+
+        <!-- ESCENA 5 -->
+        <section id="escena5">
+            <h2>El susurro abisal</h2>
+            <img src="Escena5.png" alt="Figura rodeada de rostros del abismo y daga de plata">
+            <p>
+                Porque mentiste o bajaste con rabia, el abismo te “huele”. Voces sin cuerpo te rodean,
+                no como un coro agradable, sino como presión. Te hablan de lo que temés y de lo que deseás.
+            </p>
+            <p class="dialogo">
+                “La Campana Mayor no te salvará a vos. La de Ónice sí. Tomala.”
+            </p>
+            <p>
+                La plata vibra en tu mano como si fuera un corazón prestado. Sabés que tenés tres caminos:
+                seguir el susurro y abrazar el poder de Ónice, usar la plata para imponer tu voluntad
+                y avanzar hacia la Corte… o aflojar los dedos y dejar que el abismo decida por vos.
+            </p>
+
+            <div class="opciones">
+                <a class="opcion" href="#final3">
+                    Opción 1 – Seguir el susurro y tomar la Campana de Ónice.
+                </a>
+                <a class="opcion" href="#escena4">
+                    Opción 2 – Clavar la plata para callar las voces y seguir hacia la Corte.
+                </a>
+                <a class="opcion" href="#final4">
+                    Opción 3 – Soltar la plata y dejar que el abismo decida por vos.
+                </a>
+            </div>
+        </section>
+
+        <!-- FINAL 1 -->
+        <section id="final1" class="final">
+            <h2>La Marea Regresa</h2>
+            <img src="Final1.png" alt="Figura marcada por agua oscura frente al mar que vuelve a moverse">
+            <p>
+                Tocás la Campana de Marea. El mar vuelve a moverse. La costa revive: las olas golpean
+                la orilla como si siempre hubieran estado ahí. El/la Alto/a Nyr te marca con un signo
+                de agua oscura en la muñeca:
+            </p>
+            <p class="dialogo">
+                “Ahora podés cruzar sin romper la ley.”
+            </p>
+            <p>
+                Salvaste a tu pueblo y abriste un puente frágil entre mundos.
+            </p>
+
+            <a class="boton volver" href="#intro">Volver al inicio</a>
+        </section>
+
+        <!-- FINAL 2 -->
+        <section id="final2" class="final">
+            <h2>La Verdad del Tratado</h2>
+            <img src="Final2.png" alt="Figura mirando runas brillantes sobre la aldea y el mar">
+            <p>
+                Tocás la Campana de Memoria. Ves el pasado: tu aldea robó algo sagrado de la Corte
+                Abisal de Ónice y selló el tratado para ocultarlo. El mar solo volverá si vos
+                jurás reparar esa deuda.
+            </p>
+            <p>
+                Volvés con el mar vivo… pero con una verdad que puede incendiar tu propio hogar.
+            </p>
+
+            <a class="boton volver" href="#intro">Volver al inicio</a>
+        </section>
+
+        <!-- FINAL 3 -->
+        <section id="final3" class="final">
+            <h2>Portador de Ónice</h2>
+            <img src="Final3.png" alt="Figura con marcas oscuras en la piel frente al mar agitado">
+            <p>
+                Seguís el susurro. Tocás la Campana de Ónice. Sentís el abismo entrar en tu sangre
+                como tinta. Podés obligar al mar a regresar, sí… pero ya no sos solo humano/a.
+            </p>
+            <p>
+                El Alto Nyr no te llama enemigo ni aliado: te llama <strong>amenaza nueva</strong>.
+                Salvás la costa, pero te convertís en algo que nadie entiende.
+            </p>
+
+            <a class="boton volver" href="#intro">Volver al inicio</a>
+        </section>
+
+        <!-- FINAL 4 -->
+        <section id="final4" class="final">
+            <h2>Silencio Bajo el Agua</h2>
+            <img src="Final4.png" alt="Figura encadenada bajo tres campanas gigantes en el abismo">
+            <p>
+                Cuando dejás de apretar la plata, el susurro cambia. Ya no insiste. No negocia. Se cierra sobre vos como agua helada. No hay grito, no hay caída dramática: simplemente entendés, demasiado tarde, que el abismo decidió por vos.
+                La Corte Abisal de Ónice te recibe en silencio. Las columnas se levantan alrededor como barrotes y las tres campanas cuelgan sobre tu cabeza, inmensas. Cada una vibra apenas, como si estuvieran probando el sonido de tu nombre… un nombre que empieza a borrarse. Intentás recordarlo, pero se te escapa entre los dientes como si fuera aire.
+                No morís. Eso sería fácil. Te quedás, de pie o de rodillas —da igual—, atado/a a ese salón hundido que ya no es solo un lugar, es tu destino. Afuera, el mar se mueve un poco, pero nunca del todo. La costa sobrevive a medias: ni viva, ni muerta, siempre esperando.
+             </p>
+            <p>
+                La campana que sonaba cada madrugada no era una advertencia: era tu futuro llamándote.
+                Ahora, cuando vuelve a sonar, hay algo distinto en el eco. Entre los metales, entre el agua y la piedra, se reconoce una voz nueva.
+            </p>
+            <p>La tuya. Llamando al próximo humano que se atreva a bajar.</p>
+
+            <a class="boton volver" href="#intro">Volver al inicio</a>
+        </section>
+
+    </main>
+
+</body>
+</html>

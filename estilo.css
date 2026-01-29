@@ -1,0 +1,236 @@
+/* General */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #050b10;
+    color: #f5f5f5;
+}
+
+header {
+    text-align: center;
+    padding: 0;
+    background-color: #071017;
+    border-bottom: 1px solid #222;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+
+.titulo-portada {
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+    text-shadow: 0 0 8px #000000;
+    animation: latido 2.5s infinite ease-in-out;
+}
+
+main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+/* Secciones */
+section {
+    padding: 30px 5%;
+    border-bottom: 1px solid #1a252f;
+    min-height: 100vh;              
+    display: flex;
+    flex-direction: column;
+    justify-content: center;        
+    align-items: center;            
+    text-align: center;            
+
+    background-size: cover;         
+    background-position: center;   
+    background-repeat: no-repeat;   
+}
+
+section h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+section img {
+    display: none;
+}
+
+/* Texto */
+p {
+    line-height: 1.5;
+    max-width: 900px;
+}
+
+ul {
+    padding-left: 20px;
+    max-width: 900px;
+}
+
+/* Diálogo */
+.dialogo {
+    font-style: italic;
+    color: #cde4ff;
+}
+
+/* Opciones y botones */
+.boton,
+.opcion {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background-color: #123447;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.boton:hover,
+.opcion:hover {
+    background-color: #1b4b63;
+    transform: scale(1.03);
+}
+
+/* Que cada opción salga en una línea distinta */
+.opciones .opcion {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Finales */
+.final {
+    border-top: 2px solid #314152;
+}
+
+.volver {
+    margin-top: 15px;
+    background-color: #27455c;
+}
+
+/* Mostrar solo una sección a la vez */
+main > section {
+    display: none;
+}
+
+/* Intro visible al inicio */
+main > #intro {
+    display: flex;
+}
+
+/* La sección que tenga el ancla (#escena1, #escena2, #final1, etc.) se muestra */
+main > section:target {
+    display: flex;
+}
+
+.audio {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#audio-fondo {
+    width: 140px;
+    height: 24px;
+}
+
+#intro {
+    background-image: url("Intro.png");
+}
+
+
+.intro-imagen {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 10px auto;
+}
+
+/* Imagen pequeña de la intro */
+.intro-imagen img {
+    display: block;          
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Botón circular sin texto, centrado sobre la imagen pequeña */
+.boton-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 2px solid #ffffff;
+    text-decoration: none;
+}
+
+/* Triangulito de "play" */
+.boton-play::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    width: 0;
+    height: 0;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 18px solid #ffffff;
+}
+
+/* Efecto al pasar el ratón */
+.boton-play:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+#escena1 {
+    background-image: url("Escena1.png");
+}
+
+#escena2 {
+    background-image: url("Escena2.png");
+}
+
+#escena3 {
+    background-image: url("Escena3.png");
+}
+
+#escena4 {
+    background-image: url("Escena4.png");
+}
+
+#escena5 {
+    background-image: url("Escena5.png");
+}
+
+/* Fondos de los finales */
+#final1 {
+    background-image: url("Final1.png");
+}
+
+#final2 {
+    background-image: url("Final2.png");
+}
+
+#final3 {
+    background-image: url("Final3.png");
+}
+
+#final4 {
+    background-image: url("Final4.png");
+}
